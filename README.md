@@ -37,22 +37,22 @@ Total: **22,765** lines of code across **104** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,209 · **Forks**: 83 · **Open issues**: 81 · **Contributors**: 10
+- **Stars**: 1,208 · **Forks**: 83 · **Open issues**: 82 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 80 · **Open issues**: 1 · **Commits**: 391
+- **Releases**: 81 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 80 · **Open issues**: 2 · **Commits**: 391
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 3 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-13 | 3 | 6 | 0 | 0 | 0 | 10 |
-| 360d | 2025-12-15 | 13 | 8 | 0 | 5 | 0 | 48 |
-| last720d | 2024-12-20 | 22 | 14 | 0 | 23 | 1 | 105 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-12 | 2 | 3 | 0 | 0 | 1 | 5 |
+| last180d | 2026-06-14 | 3 | 6 | 0 | 0 | 1 | 10 |
+| 360d | 2025-12-16 | 13 | 8 | 0 | 5 | 1 | 48 |
+| last720d | 2024-12-21 | 22 | 14 | 0 | 23 | 2 | 105 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dolphie lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:51:30Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:27:49Z._
