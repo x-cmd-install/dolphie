@@ -14,11 +14,11 @@ x install dolphie
 
 ## Code insight
 
-Total: **22,765** lines of code across **104** files in the top 5 languages.
+Total: **22,776** lines of code across **104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 21,291 | 1,020 | 3,856 | 86 |
+| Python | 21,302 | 1,017 | 3,863 | 86 |
 | Yaml | 943 | 15 | 43 | 6 |
 | Sh | 322 | 49 | 71 | 10 |
 | Toml | 133 | 8 | 23 | 1 |
@@ -32,8 +32,8 @@ Total: **22,765** lines of code across **104** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `6.18.0` (2026-09-15)
-- **Last commit**: 2026-09-15
+- **Latest**: `6.18.1` (2026-12-12)
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **22,765** lines of code across **104** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 80 · **Open issues**: 2 · **Commits**: 391
+- **Releases**: 82 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 81 · **Open issues**: 1 · **Commits**: 393
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-12 | 2 | 3 | 0 | 0 | 1 | 5 |
-| last180d | 2026-06-14 | 3 | 6 | 0 | 0 | 1 | 10 |
-| 360d | 2025-12-16 | 13 | 8 | 0 | 5 | 1 | 48 |
-| last720d | 2024-12-21 | 22 | 14 | 0 | 23 | 2 | 105 |
+| 30d | 2026-11-12 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-13 | 1 | 1 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-13 | 3 | 3 | 0 | 1 | 0 | 7 |
+| last180d | 2026-06-15 | 4 | 7 | 0 | 1 | 0 | 12 |
+| 360d | 2025-12-17 | 14 | 9 | 0 | 6 | 0 | 50 |
+| last720d | 2024-12-22 | 23 | 15 | 0 | 24 | 1 | 105 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dolphie lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:27:49Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:20:32Z._
