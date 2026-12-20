@@ -47,12 +47,12 @@ Total: **22,776** lines of code across **104** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-20 | 1 | 1 | 0 | 1 | 0 | 2 |
-| 90d | 2026-09-20 | 1 | 1 | 0 | 1 | 0 | 2 |
-| last180d | 2026-06-22 | 4 | 7 | 0 | 1 | 0 | 12 |
-| 360d | 2025-12-24 | 13 | 9 | 0 | 6 | 0 | 47 |
-| last720d | 2024-12-29 | 23 | 15 | 0 | 23 | 1 | 103 |
+| 30d | 2026-11-20 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-21 | 1 | 1 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-21 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last180d | 2026-06-23 | 4 | 7 | 0 | 1 | 0 | 12 |
+| 360d | 2025-12-25 | 13 | 9 | 0 | 6 | 0 | 47 |
+| last720d | 2024-12-30 | 23 | 15 | 0 | 23 | 1 | 103 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dolphie lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:00:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:31:42Z._
