@@ -47,12 +47,20 @@ Total: **22,776** lines of code across **104** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-30 | 1 | 1 | 0 | 1 | 0 | 2 |
-| 90d | 2026-09-30 | 1 | 1 | 0 | 1 | 0 | 2 |
-| last180d | 2026-07-02 | 4 | 7 | 0 | 1 | 0 | 12 |
-| 360d | 2026-01-03 | 13 | 9 | 0 | 6 | 0 | 45 |
-| last720d | 2025-01-08 | 23 | 15 | 0 | 22 | 1 | 103 |
+| 30d | 2026-11-30 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-31 | 1 | 1 | 0 | 1 | 0 | 2 |
+| 90d | 2026-10-01 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last180d | 2026-07-03 | 4 | 7 | 0 | 1 | 0 | 12 |
+| 360d | 2026-01-04 | 13 | 9 | 0 | 6 | 0 | 45 |
+| last720d | 2025-01-09 | 23 | 15 | 0 | 22 | 1 | 103 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/dolphie). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `6.18.1` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +71,4 @@ Install metadata for dolphie lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:42:16Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:00:43Z._
